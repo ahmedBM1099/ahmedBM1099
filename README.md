@@ -17,7 +17,6 @@ I build and automate Azure infrastructure with Terraform, Azure DevOps pipelines
 | Project | What it shows |
 |---|---|
 | [**azure-hub-spoke-network**](https://github.com/ahmedBM1099/azure-hub-spoke-network) | Secure hub-and-spoke network: Azure Firewall, NSGs with ASGs, private DNS, private endpoint, Bastion, firewall logs in Log Analytics. Terraform and Azure CLI. |
-| [**ski-resort-azure-devops-pipeline**](https://github.com/ahmedBM1099/ski-resort-azure-devops-pipeline) | CI/CD for a Spring Boot app: Azure Pipelines and Jenkins, Docker, Kubernetes manifests. |
 | *Coming next* | On-premises to Azure migration · AKS platform |
 
 ### Tools
